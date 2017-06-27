@@ -1,11 +1,11 @@
 # Utilisateurs
 
-| Nom      | Type    | Description                                  |
-| -------- |:-------:| -------------------------------------------- |
-| **id**   | string  | Identifier unique                            |
-| status   | boolean | Validité de l'utilisateur                    |
-| register | date    | Date d'inscription sur AlinUA                |
-| profile  | string  | Données provenant de LinkedIn au format JSON |
+| Nom      | Type    | Description                   |
+| -------- |:-------:| ----------------------------- |
+| **id**   | string  | Identifier unique             |
+| status   | boolean | Validité de l'utilisateur     |
+| register | date    | Date d'inscription sur AlinUA |
+| profile  | json    | Données provenant de LinkedIn |
 
 ## Routes disponibles
 
