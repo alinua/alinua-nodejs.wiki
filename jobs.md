@@ -1,14 +1,14 @@
 # Annonces
 
-| Nom         | Type    | Description                                  |
-| ----------- |:-------:| -------------------------------------------- |
-| **id**      | string  | Identifier unique                            |
-| status      | boolean | Validité de l'utilisateur                    |
-| date        | date    | Date de publication de l'annonce             |
-| description | json    | Description de l'annonce                     |
-| location    | json    | Emplacement de l'annonce                     |
-| validity    | date    | Date de fin de validité de l'annonce         |
-| owner       | string  | Rédacteur de l'annonce                       |
+| Nom         | Type    | Description                          |
+| ----------- |:-------:| ------------------------------------ |
+| **id**      | string  | Identifier unique                    |
+| status      | boolean | Validité de l'annonce                |
+| date        | date    | Date de publication de l'annonce     |
+| description | json    | Description de l'annonce             |
+| location    | json    | Emplacement de l'annonce             |
+| validity    | date    | Date de fin de validité de l'annonce |
+| owner       | string  | Rédacteur de l'annonce               |
 
 ## Routes disponibles
 
