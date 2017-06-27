@@ -46,7 +46,7 @@ Les données seront de la forme:
 
 ```
 
-### Récupérer un utilisateur
+### Récupérer un projet
 
 | Hyperliens                           | Méthode |
 | ------------------------------------ |:-------:|
@@ -80,7 +80,7 @@ L'*id* représente donc l'identifier unique de l'annonce. Un appel à cet hyperl
 
 ```
 
-### Éditer un utilisateur
+### Éditer un projet
 
 | Hyperliens                        | Méthode |
 | --------------------------------- |:-------:|
