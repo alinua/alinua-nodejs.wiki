@@ -96,3 +96,17 @@ Par exemple, il est possible de modifier le statut d'une annonce via la structur
     "status": false
 }
 ```
+
+### Supprimer une annonce
+
+| Hyperliens                          | Méthode |
+| ----------------------------------- |:-------:|
+| `http://localhost:3000/jobs/delete` | POST    |
+
+Pour supprimer une annonce, il suffit de fournir à la requête de suppression la structure JSON suivante:
+
+```
+{
+    "id": "ID_DE_L_ANNONCE"
+}
+```
