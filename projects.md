@@ -83,3 +83,17 @@ Par exemple, il est possible de modifier le statut d'un projet via la structure 
     "status": false
 }
 ```
+
+### Supprimer un projet
+
+| Hyperliens                              | Méthode |
+| --------------------------------------- |:-------:|
+| `http://localhost:3000/projects/delete` | POST    |
+
+Pour supprimer un projet, il suffit de fournir à la requête de suppression la structure JSON suivante:
+
+```
+{
+    "id": "ID_DU_PROJET"
+}
+```
