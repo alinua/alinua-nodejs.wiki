@@ -13,9 +13,9 @@
 
 ### Lister les projets
 
-| Hyperliens                   | Méthode |
-| ---------------------------- |:-------:|
-| `http://localhost:3000/jobs` | GET     |
+| Hyperliens                       | Méthode |
+| -------------------------------- |:-------:|
+| `http://localhost:3000/projects` | GET     |
 
 Les données seront de la forme:
 
@@ -41,9 +41,9 @@ Les données seront de la forme:
 
 ### Récupérer un projet
 
-| Hyperliens                           | Méthode |
-| ------------------------------------ |:-------:|
-| `http://localhost:3000/jobs/job/:id` | GET     |
+| Hyperliens                                   | Méthode |
+| -------------------------------------------- |:-------:|
+| `http://localhost:3000/projects/project/:id` | GET     |
 
 L'*id* représente donc l'identifier unique du projet. Un appel à cet hyperlien retournera une structure de la forme:
 
